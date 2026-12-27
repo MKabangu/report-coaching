@@ -10,6 +10,7 @@ body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 var(--font)
 a{color:var(--deep)}a:hover{color:#004E61}
 h1,h2,h3,p,ol,ul,dl,dd,blockquote{margin:0}
 button,input,textarea{font:inherit}
+h1:focus{outline:none}
 button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 
 /* Header band */
@@ -128,8 +129,8 @@ mark.hl.ok{background:#D6EEDF}mark.hl.var{background:#E4E8EE}mark.hl.sty{backgro
 .band-top a.home:focus-visible{outline-color:#fff}
 .case-card{flex-direction:column;overflow:hidden;text-decoration:none;color:var(--ink)}
 .case-card:hover{color:var(--ink)}
-.case-card .thumb{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#0b0c0e}
-.case-card .thumb img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+.case-card .thumb{display:block;height:220px;background:#0b0c0e}
+.case-card .thumb img{display:block;width:100%;height:100%;object-fit:contain}
 .case-card .body{display:flex;flex-direction:column;gap:8px;padding:18px 20px 22px}
 .cs-new{background:var(--inset);color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
 .cs-going{background:#DCEEF2;color:#00586D}
