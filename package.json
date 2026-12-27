@@ -1,0 +1,13 @@
+{
+  "name": "report-coaching",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser app that coaches radiology trainees to write reports for the people who read them.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/e2e.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
